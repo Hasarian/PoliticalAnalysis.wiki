@@ -50,7 +50,7 @@ Cette page sert à recenser les points d'accès de l'API du parlement wallon.
 
 ## Agenda
 
-### /agenda_od.php
+### /agenda_od.php?cal=recherche
 
 #### paramètres obligatoires
 
