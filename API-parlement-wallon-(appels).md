@@ -11,7 +11,7 @@ Cette page sert à recenser les points d'accès de l'API du parlement wallon.
 ### /composition_dep_od.php
 
 #### paramètres facultatifs : 
-* pa = nom du groupe
+* pa = nom du groupe (trouvable dans les informations sur les députés, il s'agit de l'abréviation du parti (ps/mr/...), ne fait pas de différence maj/minuscule )
 * circ = nom de la circonscription ([liste](https://github.com/Hasarian/PoliticalAnalysis/wiki/API-parlemant-wallon-(constantes)))
 
 ## Liste des commissions
