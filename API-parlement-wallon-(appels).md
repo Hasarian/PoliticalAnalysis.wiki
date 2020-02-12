@@ -55,10 +55,10 @@ Cette page sert à recenser les points d'accès de l'API du parlement wallon.
 #### paramètres obligatoires
 
 * idleg = identifiant de la législature (appel API)
-* idses = identifiant de la session (appel API)
 
 #### paramètres facultatifs 
 
+* idses = identifiant de la session (appel API)
 * annee 
 * mois
 * type = type de document ([liste](https://github.com/Hasarian/PoliticalAnalysis/wiki/API-parlemant-wallon-(constantes)))
