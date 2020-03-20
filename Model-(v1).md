@@ -3,6 +3,9 @@
 Cette section présentera la première version de la couche modèle utilisée dans l'API.
 Vous pourrez trouver le [schéma UML](https://github.com/Hasarian/PoliticalAnalysis/blob/master/Documentation/UML-model/model.pdf) correspondant dans la section documentation.
 
+![_image non chargée_](https://github.com/Hasarian/PoliticalAnalysis/blob/master/Documentation/images/modelV1.png)
+
+
 ## Event
 
 Cette [classe](https://github.com/Hasarian/PoliticalAnalysis/blob/master/politicalAnalysisAPI/src/main/java/be/demoustiez/politicalAnalysisAPI/model/Event.java) sert à stocker les informations relatives aux différents "événements" organisés par le parlement wallon. (exemples : séance plénière, réunion de commission). Entre autres informations, un booléen nous informe si un podcast est disponible ou pas. Un événement peut avoir accès à une commission et à une liste de publications.
